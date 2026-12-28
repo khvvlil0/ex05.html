@@ -1,18 +1,9 @@
 
-body {
-    border: 3px solid black;
+h2 + p {
+    color: red;
 }
 
-header, main, footer {
-    border: 2px solid blue;
-    padding: 10px;
+p + p {
+    background-color: #eeeeee;
 }
 
-section {
-    border: 2px solid green;
-    padding: 10px;
-}
-
-h1, h2, p, ul {
-    border: 1px solid red;
-}
